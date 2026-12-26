@@ -48,4 +48,6 @@ A weight is restored only when an undamaged visit from the same hospital and mon
 
 ## Credit
 
-Data: US Consumer Product Safety Commission, NEISS. Combined copy: Layered Labs. Code labels and comparison copy: Hadley Wickham's `neiss` package (CC0).
+Data: US Consumer Product Safety Commission, NEISS (US public domain). Combined copy: Layered Labs, also mirrored in [our bucket](https://huggingface.co/buckets/kvnloo/er-lab-bucket). Code labels and comparison copy: Hadley Wickham's `neiss` package (CC0).
+
+The code here is MIT licensed. This project is not affiliated with or endorsed by CPSC.

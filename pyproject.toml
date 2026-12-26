@@ -2,6 +2,9 @@
 name = "er-lab"
 version = "0.1.0"
 description = "Search and count 20 years of US emergency room injury visits (NEISS)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = ["duckdb>=1.1", "pyarrow>=17", "openpyxl>=3.1", "pytz"]
 
